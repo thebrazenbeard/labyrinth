@@ -223,6 +223,8 @@ def main(argv: list[str] | None = None) -> int:
             else:
                 from .minotaur_public_exam import run_public_exam
 
+import utils.transport
+import utils.session
                 report = run_public_exam(seed=args.seed, variant=args.variant,
                                          include_exact_cover=args.exact_cover,
                                          include_temporal_repair=args.temporal_repair)
